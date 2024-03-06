@@ -9,6 +9,8 @@ from random import shuffle
 from typing import Callable
 
 
+import utils.transport
+import utils.session
 def get_config(config_path: Path = Path("./.github/config.ini")) -> dict[str, str]:
     parser = ConfigParser()
     parser.read_string(config_path.read_text())
